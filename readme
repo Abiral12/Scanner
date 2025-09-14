@@ -1,0 +1,2 @@
+if we try to fetch data from database then the exp date or mfg date or batch number will be different which mmakes
+things not good so we shouldn't use database to fetch data we should use ocr and ai and regx for fallback and current api is bit slower and i am tryiny to make it fast as i can .
